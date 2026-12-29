@@ -82,7 +82,6 @@
 {"name": "LARP_BARRIER_MERGE", "in": "classic", "about": "Whether the same-sync merge and subsumption in dedup_globals run (default on; LARP_BARRIER_MERGE=0 turns them off for A/B runs, leaving only the exact-duplicate removal and FULL collapse).", "value": "0"},
 {"name": "LARP_BATCH_REMAKE", "in": "classic", "about": "These are requests to remake the *current* record, not snapshots."},
 {"name": "LARP_BCPACK_OLD_BC7", "in": "native+classic", "about": "LARP_BCPACK_OLD_BC7=1: read the BC7 dictionary's indices as before the fix (skip the word after the widths, 31 indices), for an A/B.", "value": "1"},
-{"name": "LARP_BCPACK_STREAM", "in": "native+classic", "about": "Coordinator: add LARP_BCPACK_STREAM to pipeline/manifest.rs RUNTIME_ONLY."},
 {"name": "LARP_BENCHMARK", "in": "native", "about": "It flies a camera along a route; here the player stands at STOPS on that route, put there as in any scene, and every value is measured at each of them. LARP_BENCHMARK=<goal> runs it instead of a scene, and only with a data folder that is a copy: ready makes that and says how the game has to be …"},
 {"name": "LARP_BENCHMARK_BACK", "in": "native", "about": "The player's LARP_DATA_DIR, for the way back"},
 {"name": "LARP_BENCH_ROUTE", "in": "native"},
